@@ -1,5 +1,7 @@
 1. کلاینت را از طریق کانال یا لینک زیر دانلود کنید.
 
+[Download Link](https://s5.uupload.ir/files/javadrezaei/NapsternetV%2053.0.0.apk)
+
 2. بعد از نصب وارد بخش کانفیگ شوید.
 
 ![](https://telegra.ph/file/4b550f99dff0be0130166.jpg)
