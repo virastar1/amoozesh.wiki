@@ -14,9 +14,7 @@ Software name : V2rayng
 
 4- سپس شما میتونید با انتخاب گزینه وارد کردن پیکربندی از حافظه کلیپ برد ، اقدام به پیکربندی نمایید.
 
-![](https://s6.uupload.ir/files/3_e4m4.jpg)
-
-![به زبان فارسی](https://s6.uupload.ir/files/photo6803793442_dyg2.jpg)
+![](https://s6.uupload.ir/files/photo6803793442_6a1g.jpg)
 
 5- بعد از وارد شدن کانفیگ ، کافی است تا کانفیگ را انتخاب و کانکت شوید.
 
