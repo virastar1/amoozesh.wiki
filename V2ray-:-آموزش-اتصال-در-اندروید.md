@@ -1,6 +1,6 @@
 1- نرم افزار V2rayng را از طریق گوگل پلی یا لینک زیر دانلود کنید.
 
-[Download Link :](https://github.com/2dust/v2rayNG/releases/download/1.8.5/v2rayNG_1.8.5.apk)
+[Download Link](https://github.com/2dust/v2rayNG/releases/download/1.8.5/v2rayNG_1.8.5.apk)
 
 2- بعد از نصب و اجرای برنامه کانفیگ / کانفیگ های دریافت شده را کپی کنید.
 
